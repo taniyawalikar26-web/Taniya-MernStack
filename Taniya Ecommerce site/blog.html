@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <img src="./img/logo1.png" alt="" />
+      <div class="menu-toggle">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <ul>
+        <li><a href="./index.html">Home</a></li>
+        <li><a href="./shop.html">Shop</a></li>
+        <li><a href="./blog.html">Blog</a></li>
+        <li><a href="./about.html">About</a></li>
+        <li><a href="./contactus.html">ContactUs</a></li>
+        <li><i class="fa-solid fa-magnifying-glass"></i></li>
+        <li><i class="fa-solid fa-basket-shopping"></i></li>
+      </ul>
+    </nav>
+    <section class="blog_container">
+      <div class="blog_header">
+        <div class="blog_row">
+          <div class="blog_col">
+            <img src="./img/blog/1.jpg" alt="" />
+            <p>
+              Lorem ipsum dolor sit, amet <br />
+              consectetur adipisicing elit. Necessitatibus a consequatur
+              ratione, minus <br />
+              <span>10/02/2025</span>
+            </p>
+          </div>
+          <div class="blog_col">
+            <img src="./img/blog/2.jpg" alt="" />
+            <p>
+              Lorem ipsum dolor sit, amet <br />
+              consectetur adipisicing elit. Necessitatibus a consequatur
+              ratione, minus <br />
+              <span>10/02/2025</span>
+            </p>
+          </div>
+        </div>
+        <div class="blog_row">
+          <div class="blog_col">
+            <img src="./img/blog/3.jpg" alt="" />
+            <p>
+              Lorem ipsum dolor sit, amet <br />
+              consectetur adipisicing elit. Necessitatibus a consequatur
+              ratione, minus <br />
+              <span>10/02/2025</span>
+            </p>
+          </div>
+          <div class="blog_col">
+            <img src="./img/blog/4.jpg" alt="" />
+            <p>
+              Lorem ipsum dolor sit, amet <br />
+              consectetur adipisicing elit. Necessitatibus a consequatur
+              ratione, minus <br />
+              <span>10/02/2025</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="full_container">
+      <img src="./img/blog/banner.webp" alt="" />
+    </div>
+    <div class="content">
+      <div class="blog_col">
+        <img src="./img/blog/5.jpg" alt="" />
+        <p>
+          Lorem ipsum dolor sit, amet <br />
+          consectetur adipisicing elit. Necessitatibus a consequatur ratione,
+          minus <br />
+          <span>10/02/2025</span>
+        </p>
+      </div>
+      <div class="blog_col">
+        <img src="./img/blog/6.jpg" alt="" />
+        <p>
+          Lorem ipsum dolor sit, amet <br />
+          consectetur adipisicing elit. Necessitatibus a consequatur ratione,
+          minus <br />
+          <span>10/02/2025</span>
+        </p>
+      </div>
+      <div class="blog_col">
+        <img src="./img/blog/2.jpg" alt="" />
+        <p>
+          Lorem ipsum dolor sit, amet <br />
+          consectetur adipisicing elit. Necessitatibus a consequatur ratione,
+          minus <br />
+          <span>10/02/2025</span>
+        </p>
+      </div>
+    </div>
+        <footer class="footer">
+  <div class="footer-container">
+
+    <div class="footer-box">
+      <h3>Featured</h3>
+      <ul>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Kids</a></li>
+        <li><a href="#">Shoes</a></li>
+        <li><a href="#">Cosmetics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Popular Products</h3>
+      <ul>
+        <li><a href="#">Men</a></li>
+        <li><a href="#">Women</a></li>
+        <li><a href="#">Kids</a></li>
+        <li><a href="#">Shoes</a></li>
+        <li><a href="#">Cosmetics</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <p>Address: Bengaluru</p>
+      <p>Phone: +91 7760888642</p>
+      <p>Email: myshop123@gmail.com</p>
+    </div>
+
+    <div class="footer-box footer-gallery">
+      <h3>Instagram</h3>
+      <div class="gallery">
+        <img src="./img/insta/1.jpg" alt="">
+        <img src="./img/insta/2.jpg" alt="">
+        <img src="./img/insta/3.jpg" alt="">
+        <img src="./img/insta/4.jpg" alt="">
+        <img src="./img/insta/5.jpg" alt="">
+      </div>
+    </div>
+
+  </div>
+  <hr>
+  <p class="copyright">© 2026 MyShop. All Rights Reserved.</p>
+</footer>
+  </body>
+  <script>
+    window.addEventListener("scroll", function () {
+      const nav = document.querySelector(".navbar");
+
+      if (window.scrollY > 50) {
+        nav.classList.add("sticky-shadow");
+      } else {
+        nav.classList.remove("sticky-shadow");
+      }
+    });
+
+    const toggle = document.querySelector(".menu-toggle");
+    const navMenu = document.querySelector(".navbar ul");
+
+    toggle.addEventListener("click", () => {
+      navMenu.classList.toggle("active");
+    });
+  </script>
+</html>
